@@ -1,0 +1,40 @@
+import java.io.*;
+class add
+{
+ void addition()
+{
+ int a=20,b=10;
+ System.out.println("addition="+(a+b));
+}
+}
+import java.io.*;
+class sub
+{
+ void subtraction()
+{
+ int a=20,b=10
+ System.out.println("subtraction="+(a-b));
+}
+import java.io.*;
+class mul
+{
+ void multiplication()
+{ 
+ a=20,b=10;
+ System.out.println("multiplication="+(a*b));
+}
+import java.io.*;
+class div
+{
+ void divison()
+{
+ int a=20,b=10;
+ System.out.println("division="+(a/b));
+}
+class arthemetic_operators
+{
+ public static void main(String args[])
+ {
+  arthemetic_operators add=new arthemetic_operators();
+  
+
